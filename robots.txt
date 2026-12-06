@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tanatos1987.github.io/rsd-hidden-camera-detector/sitemap.xml
